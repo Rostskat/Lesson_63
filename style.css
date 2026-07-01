@@ -1,0 +1,134 @@
+:root {
+    --color-text: #a8c4ffbb;
+    --color-title: #000000;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	font-family: 'Roboto', sans-serif;
+    color: var(--color-text);
+    background: linear-gradient(45deg,rgba(1, 7, 33, 1) 0%, rgba(66, 104, 207, 1) 67%, rgba(182, 208, 252, 1) 100%);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+ul,
+li {
+	list-style: none;
+}
+
+button {
+    font-family: 'Montserrat', sans-serif;
+    cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--color-title);
+}
+
+a {
+    font-family: 'Montserrat', sans-serif;
+	text-decoration: none;
+	color: inherit;
+}
+
+img {
+	display: block;
+    max-width: 100%;
+    height: 100%;
+	object-fit: cover;
+}
+
+.container {
+	max-width: 1600px;
+	margin: 0 auto;
+    padding: 40px;
+	display: flex;
+}
+
+.film-title {
+    font-size: 30px;
+    background: linear-gradient(90deg, rgb(124, 179, 255) 0%, hsla(170, 59%, 83%, 1) 100%);
+    background-clip: text;
+    color: transparent;
+}
+
+.film-poster-wrapper,
+.film-info-wrapper {
+    flex: 1;
+}
+
+.film-poster-wrapper {
+    width: 100%;
+    aspect-ratio: 1/1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.film-poster {
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 5px 12px 24px 4px rgba(92, 149, 255, 0.6);
+}
+
+.film-info-wrapper {
+    position: relative;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    font-weight: 500;
+    background: linear-gradient(45deg,rgba(94, 126, 255, 1) 0%, rgb(62, 76, 155) 60%);
+    border-radius: 30px;
+    box-shadow: 5px 12px 24px 4px rgba(92, 149, 255, 0.6);
+}
+
+.film-description {
+    line-height: 25px;
+}
+
+
+.film-btn {
+    display: block;
+    margin-top: auto;
+    max-width: 100px;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 5px 5px 2px black;
+    background: radial-gradient(circle,rgba(188, 255, 173, 1) 0%, rgba(11, 59, 16, 1) 100%);
+}
+
+
+@media screen and (max-width: 768px) {
+
+    .film-container {
+        flex-direction: column;
+    }
+}
+
+.film-info-wrapper:has(.film-description.lg) .film-quote {
+    font-weight: 900;
+    font-size: 18px;
+    letter-spacing: 1px;
+
+}
+
